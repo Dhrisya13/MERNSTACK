@@ -1,0 +1,27 @@
+h1{
+    color:cornflowerblue;
+    text-align: center;
+    background-color: beige;
+}
+body{
+    background-color: burlywood;
+}
+p{
+    border: 3px;
+    border-style: groove;
+    border-color: blueviolet;
+}
+#head1{
+    color:cornflowerblue;
+    text-align: center;
+    background-color: rgb(110, 90, 128);
+}
+th,td,table{
+    border:3px solid gray;
+}
+.head2{
+    background-color: rgb(110, 90, 128);
+    border:3px solid rgb(218, 172, 116);
+    margin: 50px 30px;
+    padding: 15px;
+}
